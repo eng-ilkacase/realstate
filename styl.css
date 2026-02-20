@@ -1,0 +1,345 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  overflow-x: hidden;
+}
+:root {
+  --premiarColor: #003566;
+  --secondryColor: #ffa500;
+}
+/* background image */
+.container {
+  background-image: url("imgaes/house.jpeg");
+  width: 100%;
+  height: 100vh;
+  background-position: center;
+  background-size: cover;
+}
+/* header bar  */
+.header {
+  display: flex;
+  justify-content: space-around;
+}
+.header .list {
+  margin-top: 10px;
+}
+.header .btn-1 {
+  margin-top: 10px;
+}
+/* header list  */
+.list {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  font-size: 20px;
+}
+.list li:hover {
+  background-color: #ffa500;
+  padding: 0 3px;
+  border-radius: 3px;
+  color: white;
+  cursor: pointer;
+}
+.btn-1 {
+  /* background-color: #ffa500; */
+  border: none;
+  padding: 1px 15px;
+  border-radius: 2px;
+  cursor: pointer;
+}
+.btn-1:hover {
+  background-color: var(--secondryColor);
+  color: white;
+}
+.btn-2 {
+  border: none;
+  padding: 1px 15px;
+  border-radius: 2px;
+  cursor: pointer;
+}
+.btn-2:hover {
+  background-color: var(--secondryColor);
+  color: white;
+}
+.bar {
+  display: none;
+}
+.dis {
+  margin-top: 250px;
+  color: white;
+  text-align: center;
+}
+.dis h1 {
+  margin-bottom: 10px;
+  font-size: 3.5rem;
+  text-transform: capitalize;
+}
+.dis p {
+  margin-bottom: 15px;
+  font-size: 2rem;
+  text-transform: capitalize;
+}
+.btn-3 {
+  background-color: #ffa500;
+  padding: 5px 25px;
+  border: none;
+  /* border: 1px solid black; */
+  border-radius: 4px;
+  cursor: pointer;
+}
+/* showe case */
+.showe-Case {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-top: 2rem;
+}
+.right-ShoweCase {
+  width: 400px;
+}
+/* project */
+
+.projectFlex {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-top: 20px;
+}
+.text-Project {
+  padding: 0 130px;
+  margin-top: 20px;
+}
+
+.leftSide {
+  border-radius: 20px;
+}
+.bg-leftside {
+  background-color: var(--premiarColor);
+  padding: 8px 2rem;
+  color: white;
+  position: absolute;
+  border-radius: 10px;
+  bottom: -10px;
+  left: 50px;
+}
+.parentProject {
+  position: relative;
+}
+
+/* parent-2 */
+
+.middleImge {
+  border-radius: 20px;
+}
+.parent-2 {
+  position: relative;
+}
+.bg-middle {
+  background-color: var(--premiarColor);
+  padding: 8px 2rem;
+  color: white;
+  position: absolute;
+  border-radius: 10px;
+  bottom: -10px;
+  left: 50px;
+}
+.right {
+  border-radius: 20px;
+}
+.parent-3 {
+  position: relative;
+}
+.bg-right {
+  background-color: var(--premiarColor);
+  padding: 8px 2rem;
+  color: white;
+  position: absolute;
+  border-radius: 10px;
+  bottom: -10px;
+  left: 50px;
+}
+
+/* Real-state-1  */
+.real-1 {
+  width: 200px;
+  height: 300px;
+  border-radius: 10px;
+}
+.bg-real-1 {
+  box-shadow: 0px 0px 10px gray;
+  width: 210px;
+  height: 350px;
+  padding: 5px;
+  margin-top: 25px;
+}
+.price-flex {
+  display: flex;
+  justify-content: space-between;
+  padding: 4px 10px;
+}
+.Grid-parents {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  justify-self: center;
+  margin-top: 2rem;
+}
+.btn-4 {
+  padding: 8px 20px;
+  background-color: #ffa500;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* few smie */
+.fewSmile {
+  text-align: center;
+  margin-top: 2rem;
+}
+.fewFlex {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-top: 2rem;
+}
+.fewRight {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  width: 500px;
+}
+/* contect  */
+.contect {
+  text-align: center;
+  margin-top: 1.3rem;
+}
+.contectFlex {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-top: 1.2rem;
+}
+.input-form {
+  width: 250px;
+  height: 40px;
+  margin: 4px;
+}
+.text-Area {
+  width: 510px;
+  height: 150px;
+}
+.btn-5 {
+  background-color: #ffa500;
+  padding: 8px 25px;
+  color: white;
+  border: none;
+  border-radius: 3px;
+}
+
+.footer-flex {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 1rem;
+}
+.footer {
+  text-align: center;
+  margin-top: 2rem;
+  background-color: #003566;
+  color: white;
+  padding: 5px 2px;
+}
+.footer-list {
+  list-style: none;
+  line-height: 2;
+}
+.footer-list li {
+  cursor: pointer;
+}
+.footer-list a {
+  text-decoration: none;
+  color: white;
+  
+}
+
+/* responsive layout */
+@media (max-width: 412px) {
+  .header {
+    display: flex;
+    flex-direction: column;
+  }
+  .list {
+    display: none;
+  }
+  .btn-1,
+  .btn-2 {
+    display: none;
+  }
+  .bar {
+    display: block;
+    position: absolute;
+    right: 0;
+  }
+  .showe-Case {
+    display: flex;
+    flex-direction: column;
+  }
+  .right-ShoweCase {
+    width: 350px;
+    margin-top: 1.4rem;
+  }
+  .projectFlex {
+    display: flex;
+    flex-direction: column;
+    /* place-items: center; */
+  }
+  /* .text-Project{
+    text-align: center;
+    place-items: center;
+  } */
+  .parent-2 {
+    margin: 20px 0px;
+  }
+  .Grid-parents {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .bg-real-1 {
+    width: 400px;
+    padding: 5px 10px;
+  }
+  .real-1 {
+    width: 380px;
+    height: 300px;
+    border-radius: 10px;
+  }
+  .fewFlex {
+    display: flex;
+    flex-direction: column;
+  }
+  /* .contectFlex{
+    display: flex;
+    flex-direction: ;
+  } */
+   .input-form{
+    width: 350px;
+    height: 40px;
+    margin: 4px;
+   }
+   .text-Area{
+    width: 450px;
+   }
+   .footer-flex{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    padding-left: 7px;
+    margin-top: 10px;
+   }
+}
